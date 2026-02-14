@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velvet Ember Café</title>
+
+<!-- ====== SEO + Social ====== -->
+<meta name="description" content="Velvet Ember Café - Premium Gen-Z café website demo, menu, gallery, and online ordering.">
+<meta property="og:title" content="Velvet Ember Café">
+<meta property="og:description" content="Experience premium café vibes with budget-friendly taste.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80">
+<meta property="og:url" content="https://dubeyashutosh08-ctrl.github.io/Jasmine-1176/#about">
+
+<!-- ====== Google Fonts ====== -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- ====== AOS Animation Library ====== -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<!-- ====== CSS Styling ====== -->
+<style>
+/* Reset */
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif;}
+body {background:#1c1c1c; color:#f8f0e3; scroll-behavior:smooth;}
+
+/* Navbar */
+nav {display:flex; justify-content:space-between; align-items:center; padding:20px; background:#111; position:sticky; top:0; z-index:100;}
+nav h1 {color:#f0c36d; font-size:24px;}
+nav ul {display:flex; list-style:none;}
+nav ul li {margin-left:20px;}
+nav ul li a:hover {color:#e85d04; transition:0.3s;}
+
+/* Hero */
+.hero {height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;}
+.hero h2 {font-size:48px; margin-bottom:20px;}
+.hero p {font-size:20px; margin-bottom:30px;}
+.hero a button {padding:15px 30px; font-size:18px; border:none; border-radius:8px; background:#f0c36d; color:#111; cursor:pointer; transition:0.3s;}
+.hero a button:hover {background:#e85d04; color:#fff; transform:scale(1.05);}
+
+/* Floating Order Button */
+#floatOrder {position:fixed; bottom:30px; right:30px; z-index:999; padding:15px 25px; background:#f0c36d; color:#111; border:none; border-radius:50px; cursor:pointer; font-weight:600; transition:0.3s; box-shadow:0 5px 15px rgba(0,0,0,0.3);}
+#floatOrder:hover {background:#e85d04; color:#fff; transform:scale(1.1);}
+
+/* Sections */
+section {padding:60px 20px; max-width:1200px; margin:auto;}
+h2.section-title {text-align:center; font-size:36px; margin-bottom:40px; color:#f0c36d;}
+
+/* Menu */
+.menu-grid {display:grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+.menu-item {background:#2c2c2c; border-radius:10px; overflow:hidden; transition:0.3s;}
+.menu-item:hover {transform:scale(1.03);}
+.menu-item img {width:100%; height:200px; object-fit:cover;}
+.menu-item-content {padding:15px;}
+.menu-item-content h3 {margin-bottom:10px; color:#e85d04;}
+.menu-item-content p {font-size:14px; margin-bottom:5px;}
+.menu-item-content span {font-weight:bold; color:#f0c36d;}
+
+/* About */
+.about p {text-align:center; font-size:18px; line-height:1.6;}
+
+/* Gallery */
+.gallery-grid {display:grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap:15px;}
+.gallery-grid img {width:100%; height:200px; object-fit:cover; border-radius:10px; transition:0.3s; filter:brightness(0.9);}
+.gallery-grid img:hover {transform:scale(1.05); filter:brightness(1);}
+
+/* Contact */
+.contact form {display:flex; flex-direction:column; max-width:500px; margin:auto;}
+.contact input, .contact textarea {padding:12px; margin-bottom:15px; border-radius:6px; border:none;}
+.contact a button {padding:15px; border:none; border-radius:8px; background:#f0c36d; color:#111; cursor:pointer; transition:0.3s; width:100%;}
+.contact a button:hover {background:#e85d04; color:#fff; transform:scale(1.05);}
+
+/* Footer */
+footer {text-align:center; padding:20px; background:#111; margin-top:40px; color:#777;}
+
+/* Animations */
+[data-aos] {opacity:0; transition-property:opacity, transform;}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h1>Velvet Ember Café</h1>
+  <ul>
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="hero" data-aos="fade-up">
+  <h2>Taste the Trend</h2>
+  <p>Premium café vibes, budget-friendly taste.</p>
+  <a href="https://wa.me/91YOURMOTHERSNUMBER?text=Hi,+I+want+to+place+an+order:+Name:+Item:+Quantity:+Address:" target="_blank">
+    <button>Order Now</button>
+  </a>
+</section>
+
+<!-- Menu -->
+<section id="menu" data-aos="fade-up">
+  <h2 class="section-title">Our Menu</h2>
+  <div class="menu-grid">
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80" alt="Signature Burger" loading="lazy">
+      <div class="menu-item-content">
+        <h3>Signature Burger</h3>
+        <p>Juicy beef patty with secret sauce</p>
+        <span>₹250</span>
+      </div>
+    </div>
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1600891964523-04c1d6eebfa0?auto=format&fit=crop&w=800&q=80" alt="Loaded Fries" loading="lazy">
+      <div class="menu-item-content">
+        <h3>Loaded Fries</h3>
+        <p>Cheese, bacon, and spice mix</p>
+        <span>₹150</span>
+      </div>
+    </div>
+    <div class="menu-item">
+      <img src="https://images.unsplash.com/photo-1600891964556-1d89c6f80a4c?auto=format&fit=crop&w=800&q=80" alt="Beverages" loading="lazy">
+      <div class="menu-item-content">
+        <h3>Refreshing Beverages</h3>
+        <p>Cool drinks to refresh your day</p>
+        <span>₹100</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" data-aos="fade-up">
+  <h2 class="section-title">Gallery</h2>
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=500&q=80" alt="Food1" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1600891964523-04c1d6eebfa0?auto=format&fit=crop&w=500&q=80" alt="Food2" loading="lazy">
+    <img src="https://images.unsplash.com/photo-1600891964556-1d89c6f80a4c?auto=format&fit=crop&w=500&q=80" alt="Food3" loading="lazy">
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" data-aos="fade-up">
+  <h2 class="section-title">About Us</h2>
+  <div class="about">
+    <p>Velvet Ember Café combines luxury café aesthetics with budget-friendly menus. Designed for Gen-Z taste and vibe, we give every visitor an unforgettable experience.</p>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" data-aos="fade-up">
+  <h2 class="section-title">Contact</h2>
+  <div class="contact">
+    <a href="https://wa.me/91YOURMOTHERSNUMBER?text=Hi,+I+want+to+contact:+[Write+message+here]" target="_blank">
+      <button>Send Message</button>
+    </a>
+  </div>
+</section>
+
+<!-- Floating Order Button -->
+<a href="https://wa.me/91YOURMOTHERSNUMBER?text=Hi,+I+want+to+place+an+order:+Name:+Item:+Quantity:+Address:" target="_blank">
+  <button id="floatOrder">Order Now</button>
+</a>
+
+<!-- Footer -->
+<footer data-aos="fade-up">
+  &copy; 2026 Velvet Ember Café. All Rights Reserved.
+</footer>
+
+<!-- ====== AOS Script ====== -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({duration:1000, once:true});
+</script>
+
+</body>
+  </html>
